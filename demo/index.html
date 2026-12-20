@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Avatar studio</title>
+  <style>
+    body {
+      margin: 0;
+      background: #14142b;
+      color: #faf7ff;
+      font: 16px system-ui;
+    }
+    main {
+      max-width: 540px;
+      margin: 5vh auto;
+      padding: 24px;
+    }
+    h1 {
+      font-size: 42px;
+      letter-spacing: -2px;
+      margin: 0;
+    }
+    p {
+      color: #bcbad8;
+    }
+    section {
+      background: #242440;
+      border-radius: 22px;
+      padding: 22px;
+    }
+    label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin: 14px 0;
+    }
+    input {
+      max-width: 100%;
+      accent-color: #96f5c9;
+    }
+    canvas {
+      border-radius: 14px;
+    }
+    button,
+    select,
+    ::file-selector-button {
+      background: #99f3cd;
+      color: #121236;
+      border: 0;
+      border-radius: 9px;
+      padding: 12px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button {
+      margin: 6px 6px 0 0;
+    }
+    button:last-of-type {
+      background: transparent;
+      color: #efbfff;
+    }
+  </style>
+  <main>
+    <h1>Avatar studio</h1>
+    <p>
+      Frame your portrait. Preview a style. Approve to download a 512 × 512 PNG.
+    </p>
+    <div id="root"></div>
+  </main>
+  <script type="module" src="/main.jsx"></script>
+</html>
